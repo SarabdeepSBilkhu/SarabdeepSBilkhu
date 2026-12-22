@@ -105,15 +105,6 @@ A personal health tracking platform that enables users to securely record, monit
 
 <br>
 
-## Contribution Activity
-
-<div align="center">
-  <img width="95%"
-       src="https://github-readme-activity-graph.vercel.app/graph?username=SarabdeepSBilkhu&theme=redical&hide_border=true" />
-</div>
-
-<br>
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=shark&height=150&color=0:0a66c2,100:1a1a1a&section=footer"/>
 </div>
