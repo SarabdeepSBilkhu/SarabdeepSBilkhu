@@ -41,21 +41,6 @@ An algorithm visualization platform featuring step-by-step execution replay, int
 ### Backend-in-a-Box
 A schema-driven framework that generates complete FastAPI backends from YAML definitions.
 
-### ChatCash
-A banking platform built with Flask and MySQL featuring secure backend logic, API development, and database integration.
-
-### HemaSense
-A clinical reasoning engine that interprets blood-test results using deterministic diagnostic logic and evidence-based explanations.
-
-### IntelliKernel
-An AI-assisted system optimization daemon that dynamically tunes operating system and kernel parameters.
-
-### Paranormix
-An explainable AI forensic analysis platform combining NLP, machine learning, rule engines, and evidence-grounded reasoning.
-
-### SMPHorizon Discord Bot
-A production-grade Discord bot supporting moderation, AI chat, XP systems, server monitoring, and persistent data storage.
-
 ### TrackPoint
 A real-time vehicle tracking platform using GPS data, live synchronization, route visualization, and authentication systems.
 
